@@ -1,4 +1,4 @@
-# UPSC_Chatbot
+# UPSC-chatbot-using-Python
 
 A Python-based chatbot that helps UPSC aspirants by explaining the Prelims and Mains syllabus.  
 Built using NLTK for text preprocessing and PyTorch for intent classification, it answers queries interactively and provides clear guidance on exam papers and subjects.
