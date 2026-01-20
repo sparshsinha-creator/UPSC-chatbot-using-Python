@@ -1,0 +1,73 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "Good morning"
+            ],
+            "responses": [
+                "Hello aspirant! Ready to discuss UPSC syllabus?",
+                "Hi there, let's talk UPSC prep."
+            ]
+        },
+        {
+            "tag": "prelims_syllabus",
+            "patterns": [
+                "Tell me about prelims syllabus",
+                "What is in prelims?",
+                "Prelims subjects"
+            ],
+            "responses": [
+                "UPSC Prelims has two papers: General Studies (GS) and CSAT. GS covers History, Geography, Polity, Economy, Environment, Science, and Current Affairs. CSAT tests comprehension, reasoning, and basic numeracy."
+            ]
+        },
+        {
+            "tag": "mains_syllabus",
+            "patterns": [
+                "Explain mains syllabus",
+                "What is in mains?",
+                "Mains subjects"
+            ],
+            "responses": [
+                "In UPSC Mains syallabus, an aspirant has to study topics like Indian Society, Post Independence History, World Geography, Indian Polity and Governance, International Relations, Ethics, Disaster Managemrnt."
+            ]
+        },
+        {
+            "tag": "mains_papers",
+            "patterns": [
+                "List mains papers",
+                "How many papers in mains?",
+                "Mains exam papers"
+            ],
+            "responses": [
+                "Mains has 9 papers: Paper A (Indian Language), Paper B (English), Essay, GS I, GS II, GS III, GS IV, and two optional papers."
+            ]
+        },
+        {
+            "tag": "prelims_papers",
+            "patterns": [
+                "List prelims papers",
+                "How many papers in prelims?",
+                "Prelims exam papers"
+            ],
+            "responses": [
+                "Prelims has 2 papers: General Studies (200 marks) and CSAT (200 marks). Both are objective type."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "Goodbye",
+                "See you later"
+            ],
+            "responses": [
+                "Good luck with your UPSC preparation!",
+                "Goodbye aspirant, keep studying smart!"
+            ]
+        }
+    ]
+}
